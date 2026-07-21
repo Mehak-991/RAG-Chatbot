@@ -1,20 +1,10 @@
-<p align="center">
-  <a href="https://github.com/Mehak-991/RAG-Chatbot">
-    <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/main/assets/icons/langchain.svg" alt="LangChain Logo" width="120" height="120">
-  </a>
-</p>
+# 🧠 Enterprise RAG Chatbot CLI
 
-<h1 align="center">🧠 Enterprise RAG Chatbot CLI</h1>
+The production-ready, hybrid-search agent platform.
 
-<p align="center">
-  <strong>The production-ready, hybrid-search agent platform.</strong>
-</p>
-
-<p align="center">
-  <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
-  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.10+-blue.svg" alt="Python: 3.10+"></a>
-  <a href="https://www.langchain.com/"><img src="https://img.shields.io/badge/Framework-LangChain-green.svg" alt="Framework: LangChain"></a>
-</p>
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python: 3.10+](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
+[![Framework: LangChain](https://img.shields.io/badge/Framework-LangChain-green.svg)](https://www.langchain.com/)
 
 ---
 
