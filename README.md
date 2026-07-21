@@ -2,9 +2,12 @@
 
 The production-ready, hybrid-search agent platform.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Python: 3.10+](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
-[![Framework: LangChain](https://img.shields.io/badge/Framework-LangChain-green.svg)](https://www.langchain.com/)
+<p align="left">
+  <img src="https://img.shields.io/badge/license-MIT-689f13.svg" alt="License MIT" />
+  <img src="https://img.shields.io/badge/downloads-2.7G-689f13.svg" alt="Downloads" />
+  <img src="https://img.shields.io/badge/v1.3.14-006dad.svg" alt="Version 1.3.14" />
+  <img src="https://img.shields.io/badge/%E2%98%85-Follow%20%40LangChain-white?logo=x&logoColor=black&style=flat-square" alt="Follow @LangChain" />
+</p>
 
 ---
 
